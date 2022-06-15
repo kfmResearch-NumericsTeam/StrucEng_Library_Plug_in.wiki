@@ -1,1 +1,10 @@
-Welcome to the StrucEng_Library_Plug_in wiki!
+Welcome to the StrucEngLib Plugin wiki!
+
+## For Endusers
+- Install Plugin 
+
+
+
+## For Developers
+- Set build environment:
+- Build and deploy plugin:
