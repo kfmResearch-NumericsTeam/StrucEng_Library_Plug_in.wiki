@@ -1,3 +1,7 @@
+## Install COMPAS-FEA
+Install compas-fea as described here:
+https://github.com/kfmResearch-NumericsTeam/StrucEng_Library/wiki/Installation-of-COMPAS-FEA-1
+
 ## Rhino Package Manager
 The easiest way to install StrucEngLibrary Plugin is with Rhino 7's Package Manager. Type `PackageManager` in Rhino Command line and search for `StrucEngLibPlugin` in the search bar.
 
