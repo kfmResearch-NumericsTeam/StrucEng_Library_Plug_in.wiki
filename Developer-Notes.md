@@ -19,7 +19,8 @@ StrucEng Lib implements a MVVM pattern to separate UI boiler plate code from pre
 To unify code, we align with the following key decisions:
 
 - Eto components are described in C#. A view containing constructions of Eto component is suffixed with _View_.
-- Eto components in _View_ classes use bindings to sync their state with _ViewModel_s.
+- Eto components in _View_ classes use bindings to sync their state with a _ViewModel_.
+- If an action is not complicated, a _ViewModel_ may implement it directly with a _RelayCommand_. Otherwise the action is implemented in a class prefixed with _Exec_. Action classes inherit from _CommandBase_.
 - Every ViewModel inherits from _StrucEngLib#ViewModelBase_ and is suffixed with _ViewModel_.
 - Where possible, every _View_ contains a corresponding _ViewModel_ class.
 - A _ViewModel_ is instantiated first and typically stored for later access in a shared context class. A _ViewModel_ is then passed via constructor when instantiating a _View_ class.
