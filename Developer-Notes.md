@@ -11,7 +11,7 @@ Main Build workflow, uses vagrant build script to build the project in an ubuntu
 
 #### [dotnet build](https://github.com/kfmResearch-NumericsTeam/StrucEng_Library_Plug_in/actions/workflows/dotnet_build.yml)
 Builds the solution with dotnet on a windows host. This is for testing to ensure a build outside of vagrant box.
-#### Deploy
+#### [Deploy](https://github.com/kfmResearch-NumericsTeam/StrucEng_Library_Plug_in/actions/workflows/deploy.yml)
 
 ## Design Notes
 StrucEng Lib implements a MVVM pattern to separate UI boiler plate code from presentation and business logic. Since UI code is described in C#, it is a key goal to keep UI code as simple and straight forward as possible.
