@@ -14,6 +14,7 @@ Builds the solution with dotnet on a windows host. This is for testing to ensure
 
 #### [Deploy (CD)](https://github.com/kfmResearch-NumericsTeam/StrucEng_Library_Plug_in/actions/workflows/deploy.yml)
 This action captures the process to deploy into Rhino store. It builds and tests the source tree with a version and deploys the artifact into Rhino store.
+
 ![image](https://user-images.githubusercontent.com/2311941/176892863-7bcb1cce-2459-40bd-90e6-071ec83d77bd.png)
 
 ## Design Notes
