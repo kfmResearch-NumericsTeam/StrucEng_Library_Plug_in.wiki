@@ -22,4 +22,5 @@ To unify code, we align to the following key decisions:
 - Every ViewModel inherits from _StrucEngLib#ViewModelBase_ and is suffixed with _ViewModel_.
 - Where possible, every _View_ contains a corresponding _ViewModel_ class.
 - A _ViewModel_ is instantiated first and typically stored for later access in a shared context class. A _ViewModel_ is then passed via constructor when instantiating a _View_ class.
-- There are two ways to sync model state with view model state: Legacy classes (for instance those for LinFE) sync view model state on every change to their corresponding model class. This is a decision up to each class. To unify sync, a _ViewModel_ may chose to implement _ViewModelBase#UpdateModel_ / _ViewModelBase#UpdateViewModel_
+- There are two ways to sync model state with view model state: Legacy classes (for instance those for LinFE) sync view model state on every change to their corresponding model class. This is a decision up to each class. To unify sync, a _ViewModel_ may chose to implement _ViewModelBase#UpdateModel_ and _ViewModelBase#UpdateViewModel_ to sync state. These methods are called after init and before code emit.
+- 
