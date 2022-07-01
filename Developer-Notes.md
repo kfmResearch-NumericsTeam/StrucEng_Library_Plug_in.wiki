@@ -16,7 +16,7 @@ Builds the solution with dotnet on a windows host. This is for testing to ensure
 ## Design Notes
 StrucEng Lib implements a MVVM pattern to separate UI boiler plate code from presentation and business logic. Since UI code is described in C#, it is a key goal to keep UI code as simple and straight forward as possible.
 
-To unify code, we align to the following key decisions:
+To unify code, we align with the following key decisions:
 
 - Eto components are described in C#. A view containing constructions of Eto component is suffixed with _View_.
 - Eto components in _View_ classes use bindings to sync their state with _ViewModel_s.
