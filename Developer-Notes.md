@@ -14,3 +14,12 @@ Builds the solution with dotnet on a windows host. This is for testing to ensure
 #### Deploy
 
 ## Design Notes
+StrucEng Lib implements a MVVM pattern to separate UI boiler plate code from presentation and business logic. Since UI code is described in C#, it is a key goal to keep UI code as simple and straight forward as possible.
+
+To unify code, we align to the following key decisions:
+
+- Eto UI code is described in C#. A view containing constructions of Eto component is suffixed with _View_.
+- Every ViewModel inherits from _StrucEngLib#ViewModelBase_ and is suffixed with _ViewModel_.
+- Where possible, every _View_ contains a corresponding _ViewModel_ class.
+- A _ViewModel_ is instantiated first and typically stored for later access in a shared context class. A _ViewModel_ is then passed via constructor when instantiating a _View_ class.
+- There are two ways to sync model state with view model state: Legacy classes (for instance those for LinFE) sync view model state on every change to their corresponding model class. This is a decision up to each class. To unify sync, a _ViewModel_ may chose to implement _ViewModelBase#UpdateModel_ / _ViewModelBase#UpdateViewModel_
