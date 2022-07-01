@@ -10,7 +10,7 @@ StrucEng Lib Release management is captured in [/tools/distrib/](https://github.
 Main Build workflow, uses vagrant build script to build the project in an ubuntu-box. This ensures continuous integration and checks that the build is reproducible.
 
 #### [dotnet build (CI)](https://github.com/kfmResearch-NumericsTeam/StrucEng_Library_Plug_in/actions/workflows/dotnet_build.yml)
-Builds the solution with dotnet on a windows host. This is for testing to ensure a build outside of vagrant box.
+Builds the solution with dotnet and powershell. This is for testing to ensure a build outside of vagrant box.
 
 #### [Deploy (CD)](https://github.com/kfmResearch-NumericsTeam/StrucEng_Library_Plug_in/actions/workflows/deploy.yml)
 This action captures the process to deploy into Rhino store. It builds and tests the source tree with a version and deploys the artifact into Rhino store.
