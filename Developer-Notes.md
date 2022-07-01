@@ -6,12 +6,15 @@ StrucEng Lib Release management is captured in [/tools/distrib/](https://github.
 
 
 ## Github Workflows
-#### [distrib.sh build](https://github.com/kfmResearch-NumericsTeam/StrucEng_Library_Plug_in/actions/workflows/distrib_sh_build.yml)
+#### [distrib.sh build (CI)](https://github.com/kfmResearch-NumericsTeam/StrucEng_Library_Plug_in/actions/workflows/distrib_sh_build.yml)
 Main Build workflow, uses vagrant build script to build the project in an ubuntu-box. This ensures continuous integration and checks that the build is reproducible.
 
-#### [dotnet build](https://github.com/kfmResearch-NumericsTeam/StrucEng_Library_Plug_in/actions/workflows/dotnet_build.yml)
+#### [dotnet build (CI)](https://github.com/kfmResearch-NumericsTeam/StrucEng_Library_Plug_in/actions/workflows/dotnet_build.yml)
 Builds the solution with dotnet on a windows host. This is for testing to ensure a build outside of vagrant box.
-#### [Deploy](https://github.com/kfmResearch-NumericsTeam/StrucEng_Library_Plug_in/actions/workflows/deploy.yml)
+
+#### [Deploy (CD)](https://github.com/kfmResearch-NumericsTeam/StrucEng_Library_Plug_in/actions/workflows/deploy.yml)
+This action captures the process to deploy into Rhino store. It builds and tests the source tree with a version and deploys the artifact into Rhino store.
+![image](https://user-images.githubusercontent.com/2311941/176892863-7bcb1cce-2459-40bd-90e6-071ec83d77bd.png)
 
 ## Design Notes
 StrucEng Lib implements a MVVM pattern to separate UI boiler plate code from presentation and business logic. Since UI code is described in C#, it is a key goal to keep UI code as simple and straight forward as possible.
