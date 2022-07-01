@@ -12,3 +12,5 @@ Main Build workflow, uses vagrant build script to build the project in an ubuntu
 #### [dotnet build](https://github.com/kfmResearch-NumericsTeam/StrucEng_Library_Plug_in/actions/workflows/dotnet_build.yml)
 Builds the solution with dotnet on a windows host. This is for testing to ensure a build outside of vagrant box.
 #### Deploy
+
+## Design Notes
