@@ -3,10 +3,6 @@
 StrucEng Lib is a Plugin for Rhino. Download Rhino from https://www.rhino3d.com/7/new/.  
 ETH Zurich members can use a [a floating license with Rhino Cloud Zoo](https://web.archive.org/web/20220701094920/https://gramaziokohler.arch.ethz.ch/teaching-materials/00_installation/1_rhino/) when connected with VPN.
 
-### COMPAS-FEA
-StrucEng Lib depends on Python packages installed on your machine. In order to use StrucEng Lib, [install compas-fea as described here](https://github.com/kfmResearch-NumericsTeam/StrucEng_Library/wiki/Installation-of-COMPAS-FEA-1).
-
-
 ## Install
 ### Via Rhino Package Manager
 The easiest way to install StrucEngLibrary Plugin is with Rhino 7's Package Manager. Type `PackageManager` in Rhino Command line and search for `StrucEngLibPlugin` in the search bar.
@@ -23,3 +19,25 @@ Upon restart, StrucEngLib integrates into Rhino menubar and is accessible under 
 
 [[https://user-images.githubusercontent.com/2311941/172724767-9abfdd50-2c0e-4add-b97e-b559779f3c70.png|width=500px]]
 
+The menubar is a visual shortcut for important command. All StrucEngLib Plugin Rhino commands are prefixed with `StrucEngLib*`
+## Post Installation Steps
+Upon Installation of StrucEngLib Plugin, ensure you have all necessary Python dependencies installed.
+
+### Install Python Dependencies 
+StrucEngLib Plugin includes a dependency installer. Type command `StrucEngLibInstallDependencies` to open the dialog shown below:
+
+[[https://user-images.githubusercontent.com/2311941/178058805-c734ae08-63c4-44f5-b078-c80fe9fa45ab.png|width=500px]]
+
+- 1. Select the home directory of anaconda. If anaconda is not installed, it must be downloaded and installed first (i.e. press browse website, default options are sufficient).
+- 2. Press Install, StrucEngLib Plugin will use conda to create a new virtual environment, and install compas, compas-fea and sandwichmodel.
+
+#### Manual Installation of python packages (discouraged)
+A manual installation of [compas-fea as described here](https://github.com/kfmResearch-NumericsTeam/StrucEng_Library/wiki/Installation-of-COMPAS-FEA-1).
+
+### Installation of Abaqus
+Abaqus FEA is a software suite for finite element analysis and computer-aided engineering. Its installation cannot be automated.
+For ETH Zurich members, order (free) a copy via IT shop: [Abaqus 2021](https://itshop.ethz.ch/)
+
+- Follow installation instructions in IT shop:
+  - Install: ..\AM_SIM_Abaqus_Extend.AllOS\1\setup.exe
+  - License Server (ETH VPN): SIMULIA FLEXnet with License Server: 1973@lic-abaqus-teaching.ethz.ch
