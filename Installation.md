@@ -28,7 +28,7 @@ StrucEngLib Plugin includes a dependency installer. Type command `StrucEngLibIns
 
 [[https://user-images.githubusercontent.com/2311941/178058805-c734ae08-63c4-44f5-b078-c80fe9fa45ab.png|width=500px]]
 
-- 1. Select the home directory of anaconda. If anaconda is not installed, it must be downloaded and installed first (i.e. press browse website, default options are sufficient).
+- 1. Select the home directory of anaconda. If anaconda is not installed, it must be downloaded and installed first (i.e. press browse website, select [64-Bit Graphical Installer (594 MB)](https://repo.anaconda.com/archive/Anaconda3-2022.05-Windows-x86_64.exe), default options are sufficient).
 - 2. Press Install, StrucEngLib Plugin will use conda to create a new virtual environment, and install compas, compas-fea and sandwichmodel.
 
 #### Manual Installation of python packages (discouraged)
