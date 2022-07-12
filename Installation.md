@@ -3,6 +3,9 @@
 StrucEng Lib is a Plugin for Rhino. Download Rhino from https://www.rhino3d.com/7/new/.  
 ETH Zurich members can use a [a floating license with Rhino Cloud Zoo](https://web.archive.org/web/20220701094920/https://gramaziokohler.arch.ethz.ch/teaching-materials/00_installation/1_rhino/) when connected with VPN.
 
+### Windows
+This plugin runs on Microsoft Windows only (due to Abaqus).
+
 ## Install
 ### Via Rhino Package Manager
 The easiest way to install StrucEngLibrary Plugin is with Rhino 7's Package Manager. Type `PackageManager` in Rhino Command line and search for `StrucEngLibPlugin` in the search bar.
