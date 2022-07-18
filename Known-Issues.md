@@ -12,7 +12,7 @@ This is a bug from Rhino side,  whenever a user re-open another 3dm file, All Py
   ***** Analysis failed *****
   Abaqus Error: cae exited with an error.
 ```
-In order to troubleshoot, inspect files C:\Temp\Rahmen\{Rahmen.txt, abaqus.rpy, abaqus.rphy.1}.
+In order to troubleshoot, inspect files C:\Temp\Rahmen\\{Rahmen.txt, abaqus.rpy, abaqus.rphy.1}.
 
 ## Abaqus Error: The number of cpus (4) exceeds the number of cpus available (3) (in abaqus.rpy.1)
 Run compas_fea with license=student to only use one CPU.
