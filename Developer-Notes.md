@@ -29,3 +29,6 @@ To unify code, we align with the following key decisions:
 - Where possible, every _View_ contains a corresponding _ViewModel_ class.
 - A _ViewModel_ is instantiated first and typically stored for later access in a shared context class. A _ViewModel_ is then passed via constructor when instantiating a _View_ class.
 - There are two ways to sync model state with view model state: Classes (for instance those for LinFE) sync view model state on every change to their corresponding model class. This is a decision up to each class. To unify sync, a _ViewModel_ may choose to implement _ViewModelBase#UpdateModel_ and _ViewModelBase#UpdateViewModel_ to sync state. These methods are called after init and before code emit.
+
+## Updating Sandwich Model
+The dependency installer will download the latest state of SandwichModel located in branch strucenglib_plugin at https://github.com/kfmResearch-NumericsTeam/StrucEng_Library/blob/strucenglib_plugin/Sandwichmodel/setup.py. Any changes committed to this branch will be used upon reinstallation of dependency with dependency installer.
