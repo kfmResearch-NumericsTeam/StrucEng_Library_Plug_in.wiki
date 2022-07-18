@@ -4,3 +4,6 @@
 - StrucEngLibHelp: Shows wiki page
 - StrucEngLibChangelog: Shows changelog
 - StrucEngLibAbout: Shows version
+
+## Compas Tutorial
+https://compas.dev/compas_fea/latest/tutorial.html
