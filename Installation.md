@@ -45,3 +45,5 @@ For ETH Zurich members, order (free) a copy via IT shop: [Abaqus 2021](https://i
 - Follow installation instructions in IT shop:
   - Install: ..\AM_SIM_Abaqus_Extend.AllOS\1\setup.exe
   - License Server (ETH VPN): SIMULIA FLEXnet with License Server: 1973@lic-abaqus-teaching.ethz.ch
+
+- [Installation guide (3rd party)](https://web.archive.org/web/20220718103200/https://deviceanalytics.com/install-abaqus-on-windows/)
