@@ -19,3 +19,15 @@ Run compas_fea with cpus=1 to only use one CPU.
 ```
 mdl.analyse_and_extract(software='abaqus', fields=[ 'r'], cpus=1)
 ```
+
+## Executing Model leads to KeyError: step_1
+```
+Traceback: 
+Traceback (most recent call last):
+  File "C:\Users\Andrin\AppData\Local\Temp\c81c5a72-0534-450e-9718-25b8ba780c6f.py", line 99, in <module>
+    rhino.plot_data(mdl, step='step_1', field='cmx', cbar_size=1)
+  File "C:\Users\Andrin\AppData\Roaming\McNeel\Rhinoceros\7.0\scripts\compas_fea\cad\rhino.py", line 909, in plot_data
+    nodal_data = structure.results[step]['nodal']
+KeyError: step_1
+```
+Are the Analysis Steps valid for the nodes in the step? E.g. Running reaction forces analysis on a step which contains walls and a deck, and not on a pinned nset.
