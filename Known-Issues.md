@@ -15,7 +15,7 @@ This is a bug from Rhino side,  whenever a user re-open another 3dm file, All Py
 In order to troubleshoot, inspect files C:\Temp\Rahmen\\{Rahmen.txt, abaqus.rpy, abaqus.rphy.1}.
 
 ## Abaqus Error: The number of cpus (4) exceeds the number of cpus available (3) (in abaqus.rpy.1)
-Run compas_fea with license=student to only use one CPU.
+Run compas_fea with cpus=1 to only use one CPU.
 ```
-mdl.analyse_and_extract(software='abaqus', fields=[ 'r'], license='student')
+mdl.analyse_and_extract(software='abaqus', fields=[ 'r'], cpus=1)
 ```
