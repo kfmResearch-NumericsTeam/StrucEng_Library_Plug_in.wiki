@@ -35,6 +35,8 @@ StrucEngLib Plugin includes a dependency installer. Type command `StrucEngLibIns
 - 2. Press Install, StrucEngLib Plugin will use conda to create a new virtual environment, and install compas, compas-fea and sandwichmodel.
 - 3. With 'Test Import', the python dependencies can be checked. Upon failure, an error message is shown.
 
+The installer will use compas to install python dependencies into Rhino's include directory `%AppData%\McNeel\Rhinoceros\7.0\scripts` [See installer commands](https://github.com/kfmResearch-NumericsTeam/StrucEng_Library_Plug_in/blob/master/StrucEngLib/EmbeddedResources/install.bat).
+
 #### Manual Installation of python packages (discouraged)
 A manual installation of [compas-fea as described here](https://github.com/kfmResearch-NumericsTeam/StrucEng_Library/wiki/Installation-of-COMPAS-FEA-1).
 
