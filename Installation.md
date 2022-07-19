@@ -1,10 +1,10 @@
 ## Prerequisites
-### Rhino
+### Rhino 7
 StrucEng Lib is a Plugin for Rhino. Download Rhino from https://www.rhino3d.com/7/new/.  
 ETH Zurich members can use a [a floating license with Rhino Cloud Zoo](https://web.archive.org/web/20220701094920/https://gramaziokohler.arch.ethz.ch/teaching-materials/00_installation/1_rhino/) when connected with VPN.
 
 ### Windows
-This plugin runs on Microsoft Windows only (due to Abaqus).
+This plugin runs on a recent version Microsoft Windows only (due to Abaqus).
 
 ## Install
 ### Via Rhino Package Manager
@@ -14,8 +14,9 @@ Select the latest version, then Install, and restart Rhino.
 
 [[https://user-images.githubusercontent.com/2311941/172725314-50b9c44b-6e56-4fe9-98b7-8c7836ac4053.png|width=800px]]
 
-- If you are interested in developer builds, enable `Include pre-releases` (Recommended).
+- If you are interested in developer builds, enable `Include pre-releases`.
 - Ensure you have a recent Rhino Version installed as older versions cause issues with Rhino Panels.
+- For a list of recent changes, browse [CHANGELOG](https://github.com/kfmResearch-NumericsTeam/StrucEng_Library_Plug_in/blob/master/CHANGELOG) file in the root directory of the repository.
 
 ## Menubar Integration
 Upon restart, StrucEngLib integrates into Rhino menubar and is accessible under Tools - StrucEngLib Plugin:
