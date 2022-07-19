@@ -38,9 +38,6 @@ StrucEngLib Plugin includes a dependency installer. Type command `StrucEngLibIns
 - The installer will use compas to install python dependencies into Rhino's include directory `%AppData%\McNeel\Rhinoceros\7.0\scripts` [See installer commands](https://github.com/kfmResearch-NumericsTeam/StrucEng_Library_Plug_in/blob/master/StrucEngLib/EmbeddedResources/install.bat).
 - Compas/ Compas Fea no longer recommends to set %PYTHONPATH% variable. Additionally, if you changed Rhino's Modules Search Path in Python Editor, please remove them [Source](https://compas.dev/compas_fea/latest/gettingstarted/installation.html). StrucEngLib Plugin installer will take care of python dependencies. 
 
-#### Manual Installation of python packages (discouraged)
-A manual installation of [compas-fea as described here](https://github.com/kfmResearch-NumericsTeam/StrucEng_Library/wiki/Installation-of-COMPAS-FEA-1).
-
 ### Installation of Abaqus
 Abaqus FEA is a software suite for finite element analysis and computer-aided engineering. Its installation cannot be automated.
 For ETH Zurich members, order (free) a copy via IT shop: [Abaqus 2021](https://itshop.ethz.ch/)
