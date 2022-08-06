@@ -24,6 +24,10 @@ Upon restart, StrucEngLib integrates into Rhino menubar and is accessible under 
 [[https://user-images.githubusercontent.com/2311941/172724767-9abfdd50-2c0e-4add-b97e-b559779f3c70.png|width=500px]]
 
 The menubar is a visual shortcut for important command. All StrucEngLib Plugin Rhino commands are prefixed with `StrucEngLib*`
+
+[[https://user-images.githubusercontent.com/2311941/183244303-4a0b2f43-1477-47dc-b636-ad2f90b236ec.png|width=300px]]
+
+
 ## Post Installation Steps
 Upon Installation of StrucEngLib Plugin, ensure you have all necessary Python dependencies installed.
 
