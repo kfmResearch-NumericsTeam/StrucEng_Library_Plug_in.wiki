@@ -16,7 +16,7 @@ In order to add elements or sets to StrucEngLib Plugin, select _'select...'_ but
 
 [[https://user-images.githubusercontent.com/2311941/183871209-6adf9d6d-8ad9-418d-b4f3-bba517fbfba6.png|width=500px]]
 
-### Edit Python Code in Rhino Editor
+### Edit model code in Rhino's Python editor
 Upon inspecting model code, the presented Python code can be edited in Rhino's edit Python dialog. This approach supports syntax highlighting. Press 'Open Editor' to open Rhino's Python editor. The model code is copied into clipboard and can subsequently be pasted into an empty file.
 
 [[https://user-images.githubusercontent.com/2311941/183873097-c8067347-8221-40bc-85cc-18410e16c055.png|width=500px]]
